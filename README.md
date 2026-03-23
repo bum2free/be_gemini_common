@@ -2,12 +2,27 @@
 
 This directory contains shared Python modules used across multiple Gemini CLI backend services.
 
+## Repository Information
+
+This package is now hosted in its own repository:
+[https://github.com/bum2free/be_gemini_common](https://github.com/bum2free/be_gemini_common)
+
 ## Installation
 
-To install this package in editable mode (so changes to the code are immediately reflected without reinstalling), run the following command from the **project root**:
+### Standard Installation
+
+The services can install this package automatically via their `requirements.txt`, which includes:
 
 ```bash
-pip install -e ./common
+be-gemini-common @ git+https://github.com/bum2free/be_gemini_common.git
+```
+
+### Local Development
+
+For local development and testing of changes to this module, install it in editable mode:
+
+```bash
+pip install -e .
 ```
 
 ## Included Modules

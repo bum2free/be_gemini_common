@@ -16,4 +16,4 @@ dependencies = []
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["common*"]
+include = ["be_gemini_common*"]
